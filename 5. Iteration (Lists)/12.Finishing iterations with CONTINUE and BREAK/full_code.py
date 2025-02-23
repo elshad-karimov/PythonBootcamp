@@ -1,0 +1,1 @@
+# printing all numbers from 1 to 10 except 5
