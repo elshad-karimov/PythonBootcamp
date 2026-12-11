@@ -1,0 +1,34 @@
+Afghanistan,Kabul
+Argentina,Buenos Aires
+Armenia,Yerevan
+Australia,Canberra
+Azerbaijan,Baku
+Brazil,Brasilia
+Canada,Ottawa
+China,Beijing
+Egypt,Cairo
+France,Paris
+Georgia,Tbilisi
+Germany,Berlin
+India,New Delhi
+Iran,Tehran
+Italy,Rome
+Japan,Tokyo
+Kazakhstan,Astana
+Kenya,Nairobi
+Kyrgyzstan,Bishkek
+Mongolia,Ulaanbaatar
+Nigeria,Abuja
+Norway,Oslo
+Pakistan,Islamabad
+Poland,Warsaw
+Portugal,Lisbon
+South Korea,Seoul
+Spain,Madrid
+Sweden,Stockholm
+Tajikistan,Dushanbe
+Turkey,Ankara
+Turkmenistan,Ashgabat
+Ukraine,Kyiv
+United Kingdom,London
+Uzbekistan,Tashkent
